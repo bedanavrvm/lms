@@ -1,3 +1,5 @@
+
+
 import { createResource } from 'frappe-ui'
 
 export default function translationPlugin(app) {
