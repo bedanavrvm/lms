@@ -135,7 +135,7 @@ const tabsStructure = computed(() => {
 							doctype: 'Livecode URL',
 							type: 'text',
 							description:
-								'https://docs.frappe.io/learning/falcon-self-hosting-guide',
+								'https://brehan.college/docs/falcon-self-hosting-guide',
 						},
 						{
 							label: 'Batch Confirmation Email Template',
@@ -276,7 +276,7 @@ const tabsStructure = computed(() => {
 				},
 				{
 					label: 'Email Templates',
-					description: 'Manage the email templates for your learning system',
+					description: 'Manage the email templates for Brehan College',
 					icon: 'MailPlus',
 					template: markRaw(EmailTemplates),
 				},
