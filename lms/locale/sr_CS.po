@@ -60,8 +60,8 @@ msgid "<a href=\"https://docs.frappe.io/learning\">Documentation</a>"
 msgstr "<a href=\"https://docs.frappe.io/learning\">Dokumentacija</a>"
 
 #: frontend/src/components/Modals/EmailTemplateModal.vue:50
-msgid "<p>Dear {{ member_name }},</p>\\n\\n<p>You have been enrolled in our upcoming batch {{ batch_name }}.</p>\\n\\n<p>Thanks,</p>\\n<p>Frappe Learning</p>"
-msgstr "<p>Zdravo {{ member_name }},</p>\\n\\n<p>Upisani ste u našu predstojeću grupu {{ batch_name }}.</p>\\n\\n<p>Hvala Vam,</p>\\n<p>Frappe Learning</p>"
+msgid "<p>Dear {{ member_name }},</p>\\n\\n<p>You have been enrolled in our upcoming batch {{ batch_name }}.</p>\\n\\n<p>Thanks,</p>\\n<p>Brehan College</p>"
+msgstr "<p>Zdravo {{ member_name }},</p>\\n\\n<p>Upisani ste u našu predstojeću grupu {{ batch_name }}.</p>\\n\\n<p>Hvala Vam,</p>\\n<p>Brehan College</p>"
 
 #. Header text in the LMS Workspace
 #: lms/lms/workspace/lms/lms.json
@@ -1981,8 +1981,8 @@ msgid "Dear "
 msgstr "Zdravo "
 
 #: frontend/src/components/Modals/EmailTemplateModal.vue:66
-msgid "Dear {{ member_name }},\\n\\nYou have been enrolled in our upcoming batch {{ batch_name }}.\\n\\nThanks,\\nFrappe Learning"
-msgstr "Zdravo {{ member_name }},\\n\\nUpisani ste u našu predstojeću grupu {{ batch_name }}.\\n\\nHvala Vam,\\nFrappe Learning"
+msgid "Dear {{ member_name }},\\n\\nYou have been enrolled in our upcoming batch {{ batch_name }}.\\n\\nThanks,\\nBrehan College"
+msgstr "Zdravo {{ member_name }},\\n\\nUpisani ste u našu predstojeću grupu {{ batch_name }}.\\n\\nHvala Vam,\\nBrehan College"
 
 #. Label of the default_currency (Link) field in DocType 'LMS Settings'
 #: lms/lms/doctype/lms_settings/lms_settings.json
@@ -3173,8 +3173,8 @@ msgstr "Instaliraj"
 
 #: frontend/src/components/InstallPrompt.vue:4
 #: frontend/src/components/InstallPrompt.vue:32
-msgid "Install Frappe Learning"
-msgstr "Instalirajte Frappe Learning"
+msgid "Install Brehan College"
+msgstr "Instalirajte Brehan College"
 
 #. Label of the institution_name (Data) field in DocType 'Education Detail'
 #: lms/lms/doctype/education_detail/education_detail.json
@@ -7212,8 +7212,8 @@ msgid "What does include in preview mean?"
 msgstr "Šta znači uključi u pregled?"
 
 #: frontend/src/pages/PersonaForm.vue:21
-msgid "What is your use case for Frappe Learning?"
-msgstr "Koja je Vaša namena za Frappe Learning?"
+msgid "What is your use case for Brehan College?"
+msgstr "Koja je Vaša namena za Brehan College?"
 
 #: lms/templates/courses_under_review.html:15
 msgid "When a course gets submitted for review, it will be listed here."
